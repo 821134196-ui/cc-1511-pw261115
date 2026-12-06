@@ -1,0 +1,2 @@
+# Pointwise Delivery 仅依赖 Python 标准库（Python >= 3.10，开发验证环境 3.11）。
+# 无需安装任何第三方包；测试与演示均使用标准库 unittest / multiprocessing。
